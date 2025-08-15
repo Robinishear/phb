@@ -1,0 +1,117 @@
+
+body {
+    font-family: "Roboto", serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    font-style: normal;
+    min-height: 80vh;
+    background-color: #f3f3f3;
+}
+
+
+
+.certificate-text {
+    position: absolute;
+    width: 80%;
+    margin-left: 380px;
+    font-size: 23px;
+    color: #000;
+    font-weight: bold;
+    font-family: "Roboto", serif;
+}
+
+.photo{
+    position: absolute;
+    border-radius: 10px;
+    margin-left: 805px;
+    width: 250px;
+    height: 250;
+    object-fit: cover;
+}
+.c-name{
+    position: relative;
+    left: 375px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 380px;
+    font-size: 36px;
+    color: #000;
+    font-weight: bold;
+    
+}
+
+.id-number {
+    position: absolute;
+    margin-top: -122px;
+    margin-left: -23%;
+    text-align: center;
+    color: #000;
+    font-weight: 500;
+}
+.reg-number {  
+    position: absolute;
+    margin-top: 54px;    
+}
+
+.student-name {
+    position: absolute;
+    margin-top: 124px;
+}
+
+.father-name {
+    position: absolute;
+    margin-top: 191px;
+}
+
+.mother-name {
+    position: absolute;
+    margin-top: 259px;
+}
+
+.gender {
+    position: absolute;
+    margin-top: 324px;
+}
+
+.institute {
+    position: absolute;
+    margin-top: 393px;
+}
+
+
+.thana {
+    position: absolute;
+    margin-top: 465px;
+}
+
+.district {
+    position: absolute;
+    margin-top: 532px;
+}
+
+.course {
+    position: absolute;
+    margin-top: 600px;
+}
+
+.duration {
+    position: absolute;
+    margin-top: 671px;
+}
+
+.session {
+    position: absolute;
+    margin-top: 737px;
+    
+}
+
+
+#qr-image{
+    margin-top: 24%;
+    margin-left: 69%;
+    width: 250px;
+}

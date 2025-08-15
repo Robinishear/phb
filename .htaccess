@@ -1,0 +1,52 @@
+
+
+RewriteEngine On
+
+# Ensure .php extension is automatically added for qr-verification
+RewriteCond %{REQUEST_URI} ^/frontend/qr-verification$
+RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
+RewriteRule ^frontend/qr-verification$ /frontend/qr-verification.php?id=%1 [L]
+
+# Optional: Redirect to HTTPS if not already
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+
+
+RewriteCond %{REQUEST_URI} ^/login$ [NC]
+RewriteRule ^(.*)$ /branch/login.php [L,R=301]
+
+RewriteCond %{REQUEST_URI} ^/register$ [NC]
+RewriteRule ^(.*)$ /frontend/registration.php [L,R=301]
+
+RewriteCond %{REQUEST_URI} ^/course$ [NC]
+RewriteRule ^(.*)$ /frontend/courses.php [L,R=301]
+
+# Redirect /branch to /frontend/verified-branch.php
+RewriteCond %{REQUEST_URI} ^/institute$ [NC]
+RewriteRule ^(.*)$ /frontend/verified-branch.php [L,R=301]
+
+RewriteCond %{REQUEST_URI} ^/result$ [NC]
+RewriteRule ^(.*)$ /frontend/student-result.php [L,R=301]
+
+RewriteCond %{REQUEST_URI} ^/notice$ [NC]
+RewriteRule ^(.*)$ /frontend/notice.php [L,R=301]
+
+
+
+
+
+
+
+
+
+
+ini_set('memory_limit', '256M');
+set_time_limit(300);
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

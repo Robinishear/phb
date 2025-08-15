@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Ensure .php extension is automatically added for qr-verification
+RewriteCond %{REQUEST_URI} ^/frontend/qr-verification$
+RewriteCond %{QUERY_STRING} ^id=([0-9]+)$
+RewriteRule ^frontend/qr-verification$ /frontend/qr-verification.php?id=%1 [L]
+
+# Optional: Redirect to HTTPS if not already
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
